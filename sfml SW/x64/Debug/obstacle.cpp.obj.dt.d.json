@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\2658021\\sfml sw\\sfml sw\\obstacle.cpp",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\2658021\\sfml sw\\sfml sw\\obstacle.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
